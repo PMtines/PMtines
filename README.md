@@ -11,7 +11,7 @@ I design and operate high-availability environments supporting large-scale digit
 - **[`playwright-compare-images`](https://github.com/PMtines/playwright-compare-images)** — Automated visual diffing for web endpoints and dashboards.
 
 #### Core Stack
-`Google Cloud (PCA)` · `Kubernetes (GKE)` · `Terraform` · `Zabbix 7.0` · `Grafana` · `Python` · `k6` · `Docker` · `GenAI / RAG`
+`Google Cloud (PCA)` · `Kubernetes (GKE)` · `ArgoCD` · `Zabbix 7.0` · `Grafana` · `Python` · `k6` · `Docker` · `GenAI / RAG`
 
 #### Connect
 - LinkedIn: [linkedin.com/in/ps-martins](https://www.linkedin.com/in/ps-martins/)
